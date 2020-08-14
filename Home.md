@@ -1,7 +1,8 @@
 # web-terminal
 ### Welcome to the web-terminal wiki!
 ## start
-Double ctrl or double command for mac os. The same way to close it.
+Global key combination to start `ctrl + shift + 0` for windows or `command + shift + 0` for mac.
+Page key combination to start `double ctrl` for windows or `double command` for mac. The same way to close it.
 ![](https://github.com/web-terminal/web-terminal/blob/master/js-command.gif)
 ## commands
 
