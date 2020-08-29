@@ -1,5 +1,5 @@
 # web-terminal Web终端
-### Web Terminal 是一个web终端，类似Linux shell，你可以使用js来编写脚本处理一些自动化任务，js能够操控任何隔离的web资源。同时我们提供了一些有效的命令来帮助你提升工作效率，而且你也可以自定义一些命令来完成个性化需求，同时你也可以添加第三方提供的命令，虽然第三方库还很少，但这一切都是个很好的开始，期待你能把自己写的命令提交到 [cmdhub](https://github.com/web-terminal/cmdhub) 仓库共享给其他人。
+Web Terminal 是一个web终端，类似Linux shell，你可以使用js来编写脚本处理一些自动化任务，js能够操控任何隔离的web资源。同时我们提供了一些有效的命令来帮助你提升工作效率，而且你也可以自定义一些命令来完成个性化需求，同时你也可以添加第三方提供的命令，虽然第三方库还很少，但这一切都是个很好的开始，期待你能把自己写的命令提交到 [cmdhub](https://github.com/web-terminal/cmdhub) 仓库共享给其他人。
 好了我们开始瞧瞧有哪些惊艳的功能吧。
 ## 安装
 [chrome插件](https://chrome.google.com/webstore/detail/webterminal/djnneaagmekpmmbmeicecdkgcnkcnhle)
